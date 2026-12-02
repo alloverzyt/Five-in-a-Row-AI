@@ -1,0 +1,9 @@
+# Code::Blocks / Red Panda C++ 构建产物
+*.o
+*.obj
+*.exe
+*.res
+*.layout
+*.depend
+*.bookmarks
+*.debug
