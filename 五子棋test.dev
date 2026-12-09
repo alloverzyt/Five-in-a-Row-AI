@@ -44,6 +44,19 @@ UseUTF8 = 1
 
 
 [Unit1]
+FileName = explosion.png
+Folder = 其他文件
+Compile = 0
+Link = 0
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = ASCII
+CompileCpp = 1
+
+
+[Unit2]
 FileName = boom.wav
 Folder = 其他文件
 Compile = 0
@@ -53,10 +66,12 @@ OverrideBuildCmd = 0
 BuildCmd = 
 FileEncoding = PROJECT
 RealEncoding = ASCII
+CompileCpp = 1
 
 
-[Unit2]
-FileName = utils.cpp
+[Unit3]
+FileName = main.cpp
+CompileCpp = 1
 Folder = 源文件
 Compile = 1
 Link = 1
@@ -65,20 +80,6 @@ OverrideBuildCmd = 0
 BuildCmd = 
 FileEncoding = PROJECT
 RealEncoding = UTF-8
-CompileCpp = 1
-
-
-[Unit3]
-FileName = utils.h
-CompileCpp = 0
-Folder = 头文件
-Compile = 0
-Link = 0
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = ASCII
 
 
 [VersionInfo]
@@ -102,20 +103,7 @@ SyncProduct = 1
 
 
 [Unit4]
-FileName = explosion.png
-Folder = 其他文件
-Compile = 0
-Link = 0
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = ASCII
-CompileCpp = 1
-
-
-[Unit5]
-FileName = main.cpp
+FileName = utils.cpp
 Folder = 源文件
 Compile = 1
 Link = 1
@@ -125,6 +113,19 @@ BuildCmd =
 FileEncoding = PROJECT
 RealEncoding = UTF-8
 CompileCpp = 1
+
+
+[Unit5]
+FileName = utils.h
+Folder = 头文件
+Compile = 0
+Link = 0
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = UTF-8
+CompileCpp = 0
 
 
 [CompilerSettings]

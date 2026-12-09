@@ -29,6 +29,17 @@ const Color COLOR_BLACK   = {   0,   0,   0, 255 };    // 棋子黑色
 const Color COLOR_BORDER  = { 120,  80,  40, 255 };    // 外框
 const Color COLOR_WINDOW  = { 245, 222, 179, 255 };    // 窗口背景
 
+// minimax 部分参数
+const int SIZE = 15;
+const int WIN_SCORE = 10000000; // 连五的分数（极高）
+
+// 内部的棋盘表示（0:空, 1:黑, 2:白）
+int temp_board[15][15];
+
+// 这是一个方向数组，用于检查8个方向（横、竖、两条斜线，分正反）
+const int dx[] = { -1, 1, -1, 1, 0, 0, -1, 1 };
+const int dy[] = { -1, 1, 1, -1, 1, -1, 0, 0 };
+
 // ==== 坐标转换 ===
 // (row, col) 是 0..BOARD_SIZE-1 的棋盘交点索引，返回屏幕像素坐标
 inline Vector2 BoardToScreen(int row, int col) {
@@ -106,7 +117,7 @@ int evaluateDirection(int x, int y, int player) {
 		
 		// 正向寻找
 		for (int i = 1; i <= 4; i++) {
-			int nx = x + dx[d] * i, ny = y + dy[d] * i;
+			int nx=(x+dx[d]*i),ny=(y+dy[d]*i);
 			if (nx < 0 || nx >= SIZE || ny < 0 || ny >= SIZE) { block++; break; }
 			if (temp_board[nx][ny] == player) count++;
 			else if (temp_board[nx][ny] != 0) { block++; break; } // 遇到对手

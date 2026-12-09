@@ -24,8 +24,6 @@ bool is_computer_first=0;
 
 void GUI_init_board(bitset<256>* bb, bitset<256>* wb); // 绘图函数声明
 
-void computer_cal();//电脑对战声明
-
 void init_board(){
 	blackbit.reset();
 	whitebit.reset();
@@ -45,7 +43,7 @@ int main(){
 		
 		//检测鼠标点击
 		EndDrawing();
-		computer_cal();
+		computer_cal(&blackbit, &whitebit);
 	}
 	CloseWindow();
 	return 0;

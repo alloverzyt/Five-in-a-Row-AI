@@ -14,10 +14,10 @@ CFLAGS   = $(INCS) "-fno-ms-extensions" "-O2" "-pipe" "-Werror=implicit-int" "-W
 NASM_FLAGS   =  "-f" "elf64"
 WINDRESFLAGS = 
 RES      = 五子棋test_private.res
-OBJ      = utils.o main.o $(RES)
+OBJ      = main.o utils.o $(RES)
 BIN      = 五子棋test.exe
-LINKOBJ  = "utils.o" "main.o" "五子棋test_private.res"
-CLEANOBJ = "utils.o" "main.o" "五子棋test_private.res" "五子棋test.exe"
+LINKOBJ  = "main.o" "utils.o" "五子棋test_private.res"
+CLEANOBJ = "main.o" "utils.o" "五子棋test_private.res" "五子棋test.exe"
 
 .PHONY: all all-before all-after clean clean-custom
 
@@ -30,11 +30,11 @@ clean: clean-custom
 
 	$(CXX) $(LINKOBJ) -o "五子棋test.exe" $(LIBS)
 
-utils.o: utils.cpp utils.h
-	$(CXX) -c "utils.cpp" -o "utils.o" $(CXXFLAGS) 
-
 main.o: main.cpp utils.h
 	$(CXX) -c "main.cpp" -o "main.o" $(CXXFLAGS) 
+
+utils.o: utils.cpp utils.h
+	$(CXX) -c "utils.cpp" -o "utils.o" $(CXXFLAGS) 
 
 五子棋test_private.res: 五子棋test_private.rc 
 	$(WINDRES) -i "五子棋test_private.rc" --input-format=rc -o "五子棋test_private.res" -O coff $(WINDRESFLAGS) 
