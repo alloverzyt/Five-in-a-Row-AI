@@ -1,7 +1,7 @@
 [Project]
 filename = 五子棋test.dev
 name = 五子棋test
-UnitCount = 5
+UnitCount = 7
 Type = 1
 Ver = 3
 Includes = 
@@ -44,19 +44,6 @@ UseUTF8 = 1
 
 
 [Unit1]
-FileName = explosion.png
-Folder = 其他文件
-Compile = 0
-Link = 0
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = ASCII
-CompileCpp = 1
-
-
-[Unit2]
 FileName = boom.wav
 Folder = 其他文件
 Compile = 0
@@ -69,9 +56,34 @@ RealEncoding = ASCII
 CompileCpp = 1
 
 
-[Unit3]
-FileName = main.cpp
+[Unit2]
+FileName = explosion.png
+Folder = 其他文件
+Compile = 0
+Link = 0
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = ASCII
 CompileCpp = 1
+
+
+[Unit3]
+FileName = cal.h
+Folder = 头文件
+Compile = 0
+Link = 0
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = UTF-8
+CompileCpp = 0
+
+
+[Unit4]
+FileName = cal.cpp
 Folder = 源文件
 Compile = 1
 Link = 1
@@ -80,6 +92,46 @@ OverrideBuildCmd = 0
 BuildCmd = 
 FileEncoding = PROJECT
 RealEncoding = UTF-8
+CompileCpp = 1
+
+
+[Unit5]
+FileName = main.cpp
+Folder = 源文件
+Compile = 1
+Link = 1
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = UTF-8
+CompileCpp = 1
+
+
+[Unit6]
+FileName = gui.cpp
+Folder = 源文件
+Compile = 1
+Link = 1
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = UTF-8
+CompileCpp = 1
+
+
+[Unit7]
+FileName = gui.h
+Folder = 头文件
+Compile = 0
+Link = 0
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = UTF-8
+CompileCpp = 0
 
 
 [VersionInfo]
@@ -100,32 +152,6 @@ ProductName = 五子棋test
 ProductVersion = 0.1.1.1
 AutoIncBuildNr = 0
 SyncProduct = 1
-
-
-[Unit4]
-FileName = utils.cpp
-Folder = 源文件
-Compile = 1
-Link = 1
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = UTF-8
-CompileCpp = 1
-
-
-[Unit5]
-FileName = utils.h
-Folder = 头文件
-Compile = 0
-Link = 0
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = UTF-8
-CompileCpp = 0
 
 
 [CompilerSettings]
